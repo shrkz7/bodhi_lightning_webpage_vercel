@@ -20,15 +20,15 @@ export const DEFAULT_CATALOG = [
   { id: "fr-silver-2.5-45", category: "FR Silver", length: "45 MTR", size: "2.5 SQ.MM", price: 2790, colors: WIRE_COLORS },
   { id: "fr-silver-4.0-45", category: "FR Silver", length: "45 MTR", size: "4.0 SQ.MM", price: 4285, colors: WIRE_COLORS },
   { id: "fr-silver-6.0-45", category: "FR Silver", length: "45 MTR", size: "6.0 SQ.MM", price: 6450, colors: WIRE_COLORS },
-  // 90 MTR (0.75 SQ.MM blank in 01.12.2026 sheet; retained from 13 Nov 2026)
-  { id: "fr-silver-0.75-90", category: "FR Silver", length: "90 MTR", size: "0.75 SQ.MM", price: 1950, colors: WIRE_COLORS },
+  // 90 MTR
+  { id: "fr-silver-0.75-90", category: "FR Silver", length: "90 MTR", size: "0.75 SQ.MM", price: 1845, colors: WIRE_COLORS },
   { id: "fr-silver-1.0-90", category: "FR Silver", length: "90 MTR", size: "1.0 SQ.MM", price: 2335, colors: WIRE_COLORS },
   { id: "fr-silver-1.5-90", category: "FR Silver", length: "90 MTR", size: "1.5 SQ.MM", price: 3425, colors: WIRE_COLORS },
   { id: "fr-silver-2.5-90", category: "FR Silver", length: "90 MTR", size: "2.5 SQ.MM", price: 5580, colors: WIRE_COLORS },
   { id: "fr-silver-4.0-90", category: "FR Silver", length: "90 MTR", size: "4.0 SQ.MM", price: 8485, colors: WIRE_COLORS },
   { id: "fr-silver-6.0-90", category: "FR Silver", length: "90 MTR", size: "6.0 SQ.MM", price: 12880, colors: WIRE_COLORS },
-  // 180 MTR (0.75 SQ.MM blank in 01.12.2026 sheet; retained from 13 Nov 2026)
-  { id: "fr-silver-0.75-180", category: "FR Silver", length: "180 MTR", size: "0.75 SQ.MM", price: 3685, colors: WIRE_COLORS },
+  // 180 MTR
+  { id: "fr-silver-0.75-180", category: "FR Silver", length: "180 MTR", size: "0.75 SQ.MM", price: 3515, colors: WIRE_COLORS },
   { id: "fr-silver-1.0-180", category: "FR Silver", length: "180 MTR", size: "1.0 SQ.MM", price: 4600, colors: WIRE_COLORS },
   { id: "fr-silver-1.5-180", category: "FR Silver", length: "180 MTR", size: "1.5 SQ.MM", price: 6655, colors: WIRE_COLORS },
   { id: "fr-silver-2.5-180", category: "FR Silver", length: "180 MTR", size: "2.5 SQ.MM", price: 10980, colors: WIRE_COLORS },
@@ -36,39 +36,39 @@ export const DEFAULT_CATALOG = [
   { id: "fr-silver-6.0-180", category: "FR Silver", length: "180 MTR", size: "6.0 SQ.MM", price: 25695, colors: WIRE_COLORS },
 
   // --- 3. FRLSH (90 MTR, 180 MTR) ---
-  // 90 MTR (0.75 SQ.MM blank in 01.12.2026 sheet; retained from 13 Nov 2026)
-  { id: "frlsh-0.75-90", category: "FRLSH", length: "90 MTR", size: "0.75 SQ.MM", price: 1980, colors: SINGLE_COLOR },
+  // 90 MTR
+  { id: "frlsh-0.75-90", category: "FRLSH", length: "90 MTR", size: "0.75 SQ.MM", price: 1875, colors: SINGLE_COLOR },
   { id: "frlsh-1.0-90", category: "FRLSH", length: "90 MTR", size: "1.0 SQ.MM", price: 2370, colors: SINGLE_COLOR },
   { id: "frlsh-1.5-90", category: "FRLSH", length: "90 MTR", size: "1.5 SQ.MM", price: 3475, colors: SINGLE_COLOR },
   { id: "frlsh-2.5-90", category: "FRLSH", length: "90 MTR", size: "2.5 SQ.MM", price: 5665, colors: SINGLE_COLOR },
   { id: "frlsh-4.0-90", category: "FRLSH", length: "90 MTR", size: "4.0 SQ.MM", price: 8610, colors: SINGLE_COLOR },
   { id: "frlsh-6.0-90", category: "FRLSH", length: "90 MTR", size: "6.0 SQ.MM", price: 13075, colors: SINGLE_COLOR },
-  // 180 MTR (0.75 SQ.MM blank in 01.12.2026 sheet; retained from 13 Nov 2026)
-  { id: "frlsh-0.75-180", category: "FRLSH", length: "180 MTR", size: "0.75 SQ.MM", price: 3725, colors: SINGLE_COLOR },
+  // 180 MTR
+  { id: "frlsh-0.75-180", category: "FRLSH", length: "180 MTR", size: "0.75 SQ.MM", price: 3550, colors: SINGLE_COLOR },
   { id: "frlsh-1.0-180", category: "FRLSH", length: "180 MTR", size: "1.0 SQ.MM", price: 4645, colors: SINGLE_COLOR },
   { id: "frlsh-1.5-180", category: "FRLSH", length: "180 MTR", size: "1.5 SQ.MM", price: 6720, colors: SINGLE_COLOR },
   { id: "frlsh-2.5-180", category: "FRLSH", length: "180 MTR", size: "2.5 SQ.MM", price: 11090, colors: SINGLE_COLOR },
   { id: "frlsh-4.0-180", category: "FRLSH", length: "180 MTR", size: "4.0 SQ.MM", price: 17280, colors: SINGLE_COLOR },
   { id: "frlsh-6.0-180", category: "FRLSH", length: "180 MTR", size: "6.0 SQ.MM", price: 25950, colors: SINGLE_COLOR },
 
-  // --- 4. FINOULTRA (90 MTR) --- (0.75 SQ.MM blank in 01.12.2026 sheet; retained from 13 Nov 2026)
-  { id: "finoultra-0.75-90", category: "Finoultra", length: "90 MTR", size: "0.75 SQ.MM", price: 2030, colors: SINGLE_COLOR },
+  // --- 4. FINOULTRA (90 MTR) ---
+  { id: "finoultra-0.75-90", category: "Finoultra", length: "90 MTR", size: "0.75 SQ.MM", price: 1920, colors: SINGLE_COLOR },
   { id: "finoultra-1.0-90", category: "Finoultra", length: "90 MTR", size: "1.0 SQ.MM", price: 2480, colors: SINGLE_COLOR },
   { id: "finoultra-1.5-90", category: "Finoultra", length: "90 MTR", size: "1.5 SQ.MM", price: 3480, colors: SINGLE_COLOR },
   { id: "finoultra-2.5-90", category: "Finoultra", length: "90 MTR", size: "2.5 SQ.MM", price: 5645, colors: SINGLE_COLOR },
   { id: "finoultra-4.0-90", category: "Finoultra", length: "90 MTR", size: "4.0 SQ.MM", price: 8980, colors: SINGLE_COLOR },
   { id: "finoultra-6.0-90", category: "Finoultra", length: "90 MTR", size: "6.0 SQ.MM", price: 13320, colors: SINGLE_COLOR },
 
-  // --- 5. 300/200 MTR FR --- (0.75 SQ.MM blank in 01.12.2026 sheet; retained from 13 Nov 2026)
-  { id: "fr-300-0.75", category: "300/200 Mtr FR", length: "300 MTR", size: "0.75 SQ.MM", price: 6265, colors: SINGLE_COLOR },
+  // --- 5. 300/200 MTR FR ---
+  { id: "fr-300-0.75", category: "300/200 Mtr FR", length: "300 MTR", size: "0.75 SQ.MM", price: 5975, colors: SINGLE_COLOR },
   { id: "fr-300-1.0", category: "300/200 Mtr FR", length: "300 MTR", size: "1.0 SQ.MM", price: 7805, colors: SINGLE_COLOR },
   { id: "fr-300-1.5", category: "300/200 Mtr FR", length: "300 MTR", size: "1.5 SQ.MM", price: 11305, colors: SINGLE_COLOR },
   { id: "fr-300-2.5", category: "300/200 Mtr FR", length: "300 MTR", size: "2.5 SQ.MM", price: 18650, colors: SINGLE_COLOR },
   { id: "fr-200-4.0", category: "300/200 Mtr FR", length: "200 MTR", size: "4.0 SQ.MM", price: 19365, colors: SINGLE_COLOR },
   { id: "fr-200-6.0", category: "300/200 Mtr FR", length: "200 MTR", size: "6.0 SQ.MM", price: 29090, colors: SINGLE_COLOR },
 
-  // --- 6. 300/200 MTR FRLSH --- (0.75 SQ.MM blank in 01.12.2026 sheet; retained from 13 Nov 2026)
-  { id: "frlsh-300-0.75", category: "300/200 Mtr FRLSH", length: "300 MTR", size: "0.75 SQ.MM", price: 6330, colors: SINGLE_COLOR },
+  // --- 6. 300/200 MTR FRLSH ---
+  { id: "frlsh-300-0.75", category: "300/200 Mtr FRLSH", length: "300 MTR", size: "0.75 SQ.MM", price: 6035, colors: SINGLE_COLOR },
   { id: "frlsh-300-1.0", category: "300/200 Mtr FRLSH", length: "300 MTR", size: "1.0 SQ.MM", price: 7885, colors: SINGLE_COLOR },
   { id: "frlsh-300-1.5", category: "300/200 Mtr FRLSH", length: "300 MTR", size: "1.5 SQ.MM", price: 11530, colors: SINGLE_COLOR },
   { id: "frlsh-300-2.5", category: "300/200 Mtr FRLSH", length: "300 MTR", size: "2.5 SQ.MM", price: 18835, colors: SINGLE_COLOR },
@@ -140,15 +140,15 @@ export const DEFAULT_CATALOG = [
   { id: "solar-4.0-100", category: "Solar DC Cable", length: "100 MTR", size: "4.0 SQ.MM", price: 9005, colors: SINGLE_COLOR },
   { id: "solar-6.0-100", category: "Solar DC Cable", length: "100 MTR", size: "6.0 SQ.MM", price: 13155, colors: SINGLE_COLOR },
 
-  // --- 14. CCTV CABLE --- (First/current price used for slash-separated values)
-  { id: "cctv-rg59-3+1-90", category: "CCTV Cable", length: "90 MTR", size: "RG59 (3+1)", price: 4235, colors: SINGLE_COLOR },
-  { id: "cctv-rg59-3+1-305", category: "CCTV Cable", length: "305 MTR", size: "RG59 (3+1)", price: 14345, colors: SINGLE_COLOR },
-  { id: "cctv-genz-3+1-90", category: "CCTV Cable", length: "90 MTR", size: "GENZ 3+1", price: 2385, colors: SINGLE_COLOR },
-  { id: "cctv-genz-3+1-180", category: "CCTV Cable", length: "180 MTR", size: "GENZ 3+1", price: 4700, colors: SINGLE_COLOR },
-  { id: "cctv-rg59-4+1-90", category: "CCTV Cable", length: "90 MTR", size: "RG59 (4+1)", price: 4585, colors: SINGLE_COLOR },
-  { id: "cctv-rg59-4+1-305", category: "CCTV Cable", length: "305 MTR", size: "RG59 (4+1)", price: 15545, colors: SINGLE_COLOR },
-  { id: "cctv-genz-4+1-90", category: "CCTV Cable", length: "90 MTR", size: "GENZ 4+1", price: 2685, colors: SINGLE_COLOR },
-  { id: "cctv-genz-4+1-180", category: "CCTV Cable", length: "180 MTR", size: "GENZ 4+1", price: 5305, colors: SINGLE_COLOR },
+  // --- 14. CCTV CABLE ---
+  { id: "cctv-rg59-3+1-90", category: "CCTV Cable", length: "90 MTR", size: "RG59 (3+1)", price: 4150, colors: SINGLE_COLOR },
+  { id: "cctv-rg59-3+1-305", category: "CCTV Cable", length: "305 MTR", size: "RG59 (3+1)", price: 14064, colors: SINGLE_COLOR },
+  { id: "cctv-genz-3+1-90", category: "CCTV Cable", length: "90 MTR", size: "GENZ 3+1", price: 2340, colors: SINGLE_COLOR },
+  { id: "cctv-genz-3+1-180", category: "CCTV Cable", length: "180 MTR", size: "GENZ 3+1", price: 4610, colors: SINGLE_COLOR },
+  { id: "cctv-rg59-4+1-90", category: "CCTV Cable", length: "90 MTR", size: "RG59 (4+1)", price: 4510, colors: SINGLE_COLOR },
+  { id: "cctv-rg59-4+1-305", category: "CCTV Cable", length: "305 MTR", size: "RG59 (4+1)", price: 15284, colors: SINGLE_COLOR },
+  { id: "cctv-genz-4+1-90", category: "CCTV Cable", length: "90 MTR", size: "GENZ 4+1", price: 2635, colors: SINGLE_COLOR },
+  { id: "cctv-genz-4+1-180", category: "CCTV Cable", length: "180 MTR", size: "GENZ 4+1", price: 5215, colors: SINGLE_COLOR },
 
   // --- 15. SUB/FLAT 3-CORE --- (Per-meter rate)
   { id: "subflat-1.5", category: "Sub/Flat 3-Core", length: "1 MTR", size: "1.5 SQ.MM (PVC)", price: 122.40, colors: SINGLE_COLOR },
@@ -172,32 +172,32 @@ export const DEFAULT_CATALOG = [
   { id: "tel-10p-0.4-90", category: "Telephone Cable", length: "90 MTR", size: "10 PAIR (0.4 SQ.MM)", price: 7275, colors: SINGLE_COLOR },
   { id: "tel-10p-0.5-90", category: "Telephone Cable", length: "90 MTR", size: "10 PAIR (0.5 SQ.MM)", price: 10580, colors: SINGLE_COLOR },
 
-  // --- 17. COAXIAL CABLES (JELLY) --- (First/current price used for slash-separated values)
-  { id: "coax-rg59cu-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-59 CU", price: 2350, colors: SINGLE_COLOR },
-  { id: "coax-rg59cu-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-59 CU", price: 7174, colors: SINGLE_COLOR },
-  { id: "coax-rg6cu-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-6 CU", price: 3260, colors: SINGLE_COLOR },
-  { id: "coax-rg6cu-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-6 CU", price: 9940, colors: SINGLE_COLOR },
-  { id: "coax-rg11cu-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-11 CU", price: 7605, colors: SINGLE_COLOR },
-  { id: "coax-rg11cu-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-11 CU", price: 23195, colors: SINGLE_COLOR },
-  { id: "coax-rg6ccs-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-6 CCS", price: 1845, colors: SINGLE_COLOR },
-  { id: "coax-rg6ccs-90eco", category: "Coaxial Cable (Jelly)", length: "90M Eco Light", size: "RG-6 CCS", price: 1395, colors: SINGLE_COLOR },
-  { id: "coax-rg6ccs-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-6 CCS", price: 5624, colors: SINGLE_COLOR },
-  { id: "coax-rg11ccs-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-11 CCS", price: 3645, colors: SINGLE_COLOR },
-  { id: "coax-rg11ccs-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-11 CCS", price: 11110, colors: SINGLE_COLOR },
-  { id: "coax-rg11cca-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-11 CCA", price: 4225, colors: SINGLE_COLOR },
-  { id: "coax-rg11cca-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-11 CCA", price: 12892, colors: SINGLE_COLOR },
+  // --- 17. COAXIAL CABLES (JELLY) ---
+  { id: "coax-rg59cu-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-59 CU", price: 2215, colors: SINGLE_COLOR },
+  { id: "coax-rg59cu-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-59 CU", price: 6756, colors: SINGLE_COLOR },
+  { id: "coax-rg6cu-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-6 CU", price: 3080, colors: SINGLE_COLOR },
+  { id: "coax-rg6cu-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-6 CU", price: 9394, colors: SINGLE_COLOR },
+  { id: "coax-rg11cu-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-11 CU", price: 7150, colors: SINGLE_COLOR },
+  { id: "coax-rg11cu-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-11 CU", price: 21808, colors: SINGLE_COLOR },
+  { id: "coax-rg6ccs-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-6 CCS", price: 1740, colors: SINGLE_COLOR },
+  { id: "coax-rg6ccs-90eco", category: "Coaxial Cable (Jelly)", length: "90M Eco Light", size: "RG-6 CCS", price: 1375, colors: SINGLE_COLOR },
+  { id: "coax-rg6ccs-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-6 CCS", price: 5307, colors: SINGLE_COLOR },
+  { id: "coax-rg11ccs-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-11 CCS", price: 3405, colors: SINGLE_COLOR },
+  { id: "coax-rg11ccs-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-11 CCS", price: 10385, colors: SINGLE_COLOR },
+  { id: "coax-rg11cca-100", category: "Coaxial Cable (Jelly)", length: "100 MTR", size: "RG-11 CCA", price: 3910, colors: SINGLE_COLOR },
+  { id: "coax-rg11cca-305", category: "Coaxial Cable (Jelly)", length: "305 MTR", size: "RG-11 CCA", price: 11926, colors: SINGLE_COLOR },
 
   // --- 18. UTP LAN CABLE (305 MTR) ---
   { id: "lan-cat6-305", category: "UTP LAN Cable", length: "305 MTR", size: "CAT6 4P", price: 16660, colors: SINGLE_COLOR },
   { id: "lan-cat5-305", category: "UTP LAN Cable", length: "305 MTR", size: "CAT5 4P", price: 12890, colors: SINGLE_COLOR },
 
-  // --- 19. SPEAKER CABLES (100 MTR) --- (First/current price used for slash-separated values)
-  { id: "spk-0.5-100", category: "Speaker Cable", length: "100 MTR", size: "0.5 SQ.MM", price: 2630, colors: SINGLE_COLOR },
-  { id: "spk-0.75-100", category: "Speaker Cable", length: "100 MTR", size: "0.75 SQ.MM", price: 3840, colors: SINGLE_COLOR },
-  { id: "spk-1.0-100", category: "Speaker Cable", length: "100 MTR", size: "1.0 SQ.MM", price: 4705, colors: SINGLE_COLOR },
-  { id: "spk-1.5-100", category: "Speaker Cable", length: "100 MTR", size: "1.5 SQ.MM", price: 7045, colors: SINGLE_COLOR },
-  { id: "spk-2.0-100", category: "Speaker Cable", length: "100 MTR", size: "2.0 SQ.MM", price: 10985, colors: SINGLE_COLOR },
-  { id: "spk-2.5-100", category: "Speaker Cable", length: "100 MTR", size: "2.5 SQ.MM", price: 11710, colors: SINGLE_COLOR }
+  // --- 19. SPEAKER CABLES (100 MTR) ---
+  { id: "spk-0.5-100", category: "Speaker Cable", length: "100 MTR", size: "0.5 SQ.MM", price: 2540, colors: SINGLE_COLOR },
+  { id: "spk-0.75-100", category: "Speaker Cable", length: "100 MTR", size: "0.75 SQ.MM", price: 3710, colors: SINGLE_COLOR },
+  { id: "spk-1.0-100", category: "Speaker Cable", length: "100 MTR", size: "1.0 SQ.MM", price: 4545, colors: SINGLE_COLOR },
+  { id: "spk-1.5-100", category: "Speaker Cable", length: "100 MTR", size: "1.5 SQ.MM", price: 6800, colors: SINGLE_COLOR },
+  { id: "spk-2.0-100", category: "Speaker Cable", length: "100 MTR", size: "2.0 SQ.MM", price: 10605, colors: SINGLE_COLOR },
+  { id: "spk-2.5-100", category: "Speaker Cable", length: "100 MTR", size: "2.5 SQ.MM", price: 11305, colors: SINGLE_COLOR }
 ];
 
 export const STORE_INFO = {
